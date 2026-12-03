@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ETO-v35';
+const CACHE_NAME = 'ETO-v36';
 
 const APP_SHELL = [
     './',
